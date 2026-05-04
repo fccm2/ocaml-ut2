@@ -1,0 +1,3 @@
+$ make -f make
+$ make -f ut2.mk mod
+$ make -f ut2.mk man
